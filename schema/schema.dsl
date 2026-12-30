@@ -19,6 +19,11 @@ object.enable: 3000 | thread | 0 | 0 | 0
 object.field.enable: 3000 | 1 | body | 7 | 0 | 0
 object.field.enable: 3000 | 2 | type | 5 | 0 | 0
 object.field.enable: 3000 | 3 | setting | 5 | 0 | 0
+# Field 4 is reserved for package payloads that the workspace configures with
+# object.field.encryption. It is optional: existing packages keep using field 1.
+# A root configured with object.field.encryption: 3000 | 4 | 1 rejects plaintext
+# writes to this field; readers must decrypt it through a key manager.
+object.field.enable: 3000 | 4 | protectedBody | 7 | 0 | 0
 
 # Content types use <package>.<subtype>.<version>, for example
 # threads.text.1 or chat.message.1. The regex is intentionally lowercase only.

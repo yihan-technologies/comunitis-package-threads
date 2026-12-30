@@ -1,13 +1,13 @@
 {
   "id": "io.comunitis.threads",
   "name": "Threads",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "maintainerKey": "89ekDXKckiPAfR2qPGZrVzS5Usrcb6b7AqHoHKmJr5sN",
   "schema": [
     "schema/schema.dsl"
   ],
   "signatureFile": "comunitis-package.sig",
   "files": {
-    "schema/schema.dsl": "37f7d166a0ce0cdd6aafc78cd6bc13b00ca94a5c8400d3a34e8ce7e2b90417f7"
+    "schema/schema.dsl": "87e8bb238e38e588eb1932a2186b9e8dc17693f3042831265a453bb513fed36d"
   }
 }
